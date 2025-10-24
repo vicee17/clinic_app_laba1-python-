@@ -1,0 +1,15 @@
+[
+  {
+    "first_name": "John",
+    "last_name": "Doe",
+    "birth_date": "1990-01-01T00:00:00",
+    "gender": "male",
+    "address": {
+      "street": "Main St",
+      "city": "Moscow",
+      "postal_code": "101000"
+    },
+    "patient_id": "P1",
+    "medical_records": []
+  }
+]
