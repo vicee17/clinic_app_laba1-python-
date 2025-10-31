@@ -11,5 +11,44 @@
     },
     "patient_id": "P1",
     "medical_records": []
+  },
+  {
+    "first_name": "Alice",
+    "last_name": "Smith",
+    "birth_date": "1985-06-15T00:00:00",
+    "gender": "female",
+    "address": {
+      "street": "Main St",
+      "city": "Moscow",
+      "postal_code": "101000"
+    },
+    "patient_id": "P2",
+    "medical_records": []
+  },
+  {
+    "first_name": "Bob",
+    "last_name": "Johnson",
+    "birth_date": "2000-12-20T00:00:00",
+    "gender": "male",
+    "address": {
+      "street": "Main St",
+      "city": "Moscow",
+      "postal_code": "101000"
+    },
+    "patient_id": "P3",
+    "medical_records": []
+  },
+  {
+    "first_name": "Vladimir",
+    "last_name": "Devyatov",
+    "birth_date": "2006-04-27T00:00:00",
+    "gender": "male",
+    "address": {
+      "street": "Main St",
+      "city": "Moscow",
+      "postal_code": "101000"
+    },
+    "patient_id": "P4",
+    "medical_records": []
   }
 ]
