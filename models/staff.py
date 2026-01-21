@@ -1,8 +1,6 @@
 from typing import List, Dict, Any
 from datetime import datetime
-
 from .base import Person, Address, Gender
-
 
 class Doctor(Person):
     def __init__(
@@ -23,12 +21,11 @@ class Doctor(Person):
         return f"Dr. {self.first_name} {self.last_name} ({self.specialty})"
 
     def to_dict(self) -> Dict[str, Any]:
-        """Для сериализации."""
         base_dict = super().to_dict()
         base_dict.update({
             'doctor_id': self.doctor_id,
             'specialty': self.specialty,
-            'appointments': [a.to_dict() for a in self.appointments]  # Рекурсивно
+            'appointments': [a.to_dict() for a in self.appointments] 
         })
         return base_dict
 
@@ -52,7 +49,6 @@ class Nurse(Person):
         base_dict = super().to_dict()
         base_dict['nurse_id'] = self.nurse_id
         return base_dict
-
 
 class Receptionist(Person):
     def __init__(

@@ -5,7 +5,6 @@ from datetime import datetime
 from .base import Status, Address
 from .patients import Patient
 
-
 class Department:
     def __init__(self, department_id: str, name: str) -> None:
         self.department_id: str = department_id
@@ -26,7 +25,6 @@ class Department:
             'doctors': [d.to_dict() for d in self.doctors],
             'nurses': [n.to_dict() for n in self.nurses]
         }
-
 
 class Clinic:
     def __init__(self, clinic_id: str, name: str) -> None:
@@ -51,7 +49,6 @@ class Clinic:
             'appointments': [a.to_dict() for a in self.appointments]
         }
 
-
 class Appointment:
     def __init__(self, appointment_id: str, patient: Patient, doctor: 'Doctor', date_time: datetime,  # Строка для Doctor
                  status: Status = Status.SCHEDULED) -> None:
@@ -72,7 +69,6 @@ class Appointment:
             'date_time': self.date_time.isoformat(),
             'status': self.status.value
         }
-
 
 class Medicine:
     def __init__(self, medicine_id: str, name: str, manufacturer: str) -> None:

@@ -2,7 +2,6 @@ from typing import List, Dict, Any
 from datetime import datetime
 from .base import Person, Address, Gender
 
-
 class Patient(Person):
     def __init__(
       self, 
@@ -30,7 +29,6 @@ class Patient(Person):
         })
         return base_dict
 
-
 class MedicalRecord:
     def __init__(self, record_id: str, patient: Patient, date: datetime) -> None:
         self.record_id: str = record_id
@@ -53,7 +51,6 @@ class MedicalRecord:
             'prescriptions': [p.to_dict() for p in self.prescriptions]
         }
 
-
 class Diagnosis:
     def __init__(self, diagnosis_id: str, name: str, description: str) -> None:
         self.diagnosis_id: str = diagnosis_id
@@ -67,7 +64,6 @@ class Diagnosis:
             'description': self.description
         }
 
-
 class Treatment:
     def __init__(self, treatment_id: str, name: str, description: str) -> None:
         self.treatment_id: str = treatment_id
@@ -80,7 +76,6 @@ class Treatment:
             'name': self.name,
             'description': self.description
         }
-
 
 class Prescription:
     def __init__(

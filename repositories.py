@@ -1,9 +1,6 @@
 from abc import ABC, abstractmethod
 from typing import List, Optional, Any, Dict
 
-from models import Patient, Doctor, Appointment
-
-
 class Repository(ABC):
     @abstractmethod
     def create(self, entity: Any) -> None:

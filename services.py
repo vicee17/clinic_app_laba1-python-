@@ -1,10 +1,8 @@
 from datetime import datetime
 from typing import List
-
 from models import Patient, Appointment, Status
 from exceptions import ClinicException, PatientNotFoundException, AppointmentNotFoundException, InvalidDateException
 from repositories import Repository
-
 
 class PatientService:
     def __init__(self, repository: Repository) -> None:
@@ -42,7 +40,6 @@ class PatientService:
 
     def list_patients(self) -> List[Patient]:
         return [p for p in self._repository.list_all() if isinstance(p, Patient)]
-
 
 class AppointmentService:
     def __init__(self, repository: Repository) -> None:

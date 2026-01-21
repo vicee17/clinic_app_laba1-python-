@@ -1,8 +1,7 @@
 from abc import ABC, abstractmethod
 from datetime import datetime
 from enum import Enum
-from typing import List, Dict, Any
-
+from typing import Dict, Any
 
 class Gender(Enum):
     MALE = "male"
@@ -27,7 +26,6 @@ class Address:
             'city': self.city,
             'postal_code': self.postal_code
         }
-
 
 class Person(ABC):
     def __init__(

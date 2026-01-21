@@ -3,7 +3,6 @@ from typing import List, Dict, Any
 import xml.etree.ElementTree as ET
 from xml.dom import minidom
 import json
-
 from models import * 
 
 
@@ -15,7 +14,6 @@ class Serializer(ABC):
     @abstractmethod
     def from_file(self, filename: str) -> List[Dict[str, Any]]:
         pass
-
 
 class JSONSerializer(Serializer):
     def to_file(self, data: List[Any], filename: str) -> None:
@@ -36,7 +34,6 @@ class JSONSerializer(Serializer):
         except (IOError, json.JSONDecodeError) as e:
             print(f"Error loading from {filename}: {e}")
             raise Exception(f"Failed to load from {filename}: {str(e)}")
-
 
 class XMLSerializer(Serializer):
     def to_file(self, data: List[Any], filename: str) -> None:

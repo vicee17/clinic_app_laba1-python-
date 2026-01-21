@@ -1,12 +1,9 @@
 from datetime import datetime
-from typing import List
-
 from models import Gender, Status, Address, Patient, Doctor, Appointment
 from repositories import InMemoryRepository
 from services import PatientService, AppointmentService
 from serializers import JSONSerializer, XMLSerializer
 from exceptions import PatientNotFoundException, AppointmentNotFoundException, InvalidDateException, ClinicException
-
 
 def parse_date(date_str: str) -> datetime:
     try:
@@ -14,7 +11,6 @@ def parse_date(date_str: str) -> datetime:
     except ValueError:
         print("Ошибка: Дата в формате YYYY-MM-DD (e.g., 1990-01-01)")
         return None
-
 
 def parse_datetime(datetime_str: str) -> datetime:
     try:
@@ -34,7 +30,6 @@ def parse_gender(gender_str: str) -> Gender:
         print("Ошибка: Пол 'male' или 'female'")
         return None
 
-
 def parse_status(status_str: str) -> Status:
     status_str = status_str.lower()
     if status_str == "scheduled":
@@ -47,7 +42,6 @@ def parse_status(status_str: str) -> Status:
         print("Ошибка: Статус 'scheduled', 'completed' или 'cancelled'")
         return None
 
-
 def serialize_data(patient_service: PatientService, appointment_service: AppointmentService):
     json_serializer = JSONSerializer()
     xml_serializer = XMLSerializer()
@@ -57,7 +51,6 @@ def serialize_data(patient_service: PatientService, appointment_service: Appoint
         print("Данные сохранены в patients.json и appointments.xml")
     except ClinicException as e:
         print(f"Ошибка сериализации: {e}")
-
 
 def cli_mode(patient_service: PatientService, appointment_service: AppointmentService):
     print("Команды:")
